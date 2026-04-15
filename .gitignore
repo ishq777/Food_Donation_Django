@@ -1,0 +1,24 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+# Database
+*.sqlite3          # Keeps local dev data out of the repo
+
+# Django specific
+static/            # If you use 'collectstatic' locally
+media/             # User-uploaded files (images, etc.)
+
+# Logs
+*.log              # Debug and error logs
+
+# macOS/Windows system files
+.DS_Store
+Thumbs.db

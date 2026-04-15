@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+django
+djangorestframework
+django-filter
+python-dotenv
+sqlalchemy
+psycopg2-binary
+drf-yasg
+djangorestframework-simplejwt
+django-import-export
+django-cors-headers
+Pillow
